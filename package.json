@@ -1,0 +1,37 @@
+{
+  "name": "desktop-beautifier",
+  "version": "1.0.0",
+  "description": "A beautiful desktop beautification software for macOS",
+  "main": "main.js",
+  "scripts": {
+    "dev": "NODE_ENV=development concurrently \"vite\" \"electron .\"",
+    "dev:prod": "NODE_ENV=production concurrently \"vite\" \"electron .\"",
+    "start": "electron .",
+    "build": "NODE_ENV=production vite build && electron-builder",
+    "build:dev": "NODE_ENV=development vite build && electron-builder",
+    "build:prod": "NODE_ENV=production vite build && electron-builder",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "electron",
+    "desktop",
+    "beautifier",
+    "macos"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.0.3",
+    "concurrently": "^9.2.1",
+    "electron": "^39.2.7",
+    "electron-builder": "^26.0.12",
+    "element-plus": "^2.12.0",
+    "unplugin-element-plus": "^0.11.2",
+    "vite": "^7.3.0"
+  },
+  "dependencies": {
+    "electron-store": "^8.1.0",
+    "vue": "^3.5.25",
+    "vue-router": "^4.6.4"
+  }
+}
